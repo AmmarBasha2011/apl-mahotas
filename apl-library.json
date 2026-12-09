@@ -1,20 +1,20 @@
 {
-  "name": "mahotas",
-  "package": "mahotas",
-  "version": "1.0.0",
-  "title": "مكتبة mahotas — مكتبة mahotas للغة APL للغة APL",
-  "description": "مكتبة mahotas للغة APL. كلمات عربية للغة APL تلف حزمة mahotas.",
-  "entry": "mahotas_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mahotas"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mahotas"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mahotas"
+ "name": "mahotas",
+ "package": "mahotas",
+ "version": "1.0.0",
+ "title": "مكتبة mahotas للغة APL",
+ "description": "مكتبة mahotas للغة APL. كلمات عربية للغة APL تلف حزمة mahotas.",
+ "entry": "mahotas_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mahotas"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mahotas"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mahotas"
 }
