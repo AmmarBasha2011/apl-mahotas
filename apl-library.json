@@ -3,7 +3,7 @@
  "package": "mahotas",
  "version": "1.0.0",
  "title": "مكتبة mahotas للغة APL",
- "description": "مكتبة mahotas للغة APL. كلمات عربية للغة APL تلف حزمة mahotas.",
+ "description": "معالجة الصور بالحوسبة المرئية بأسماء عربية: رسم المضلّعات وتعبئتها.",
  "entry": "mahotas_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
